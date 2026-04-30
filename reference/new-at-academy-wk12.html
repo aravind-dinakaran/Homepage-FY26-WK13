@@ -1,0 +1,464 @@
+<style>
+    .svg-new-finds-for-you {
+        width: clamp(240px, 33.21vw, 550px);
+    }
+
+    #new-finds-for-you .scrollable-card-wrapper {
+        --card-gap: clamp(1rem, 1.63vw, 1.69rem);
+        --card-count: 4;
+        --prev-btn-hover-img: url('https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt85d13c756fd4c87f/6668cc8105319148701f3beb/left-arrow_hover.svg');
+        --next-btn-hover-img: url('https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltc1bb7050ac69c4dc/6668c1d8a70874062b612002/arrow_hover.svg');
+    }
+
+    #new-finds-for-you .scrollable-container-new-finds .scrollable-card-count-based-width {
+        min-width: 225px;
+    }
+
+    #scrollable-container-new-finds .css-scroll-btn {
+        top: 45%;
+    }
+
+    #new-finds-for-you .video-control-button {
+        position: absolute;
+        bottom: 1rem;
+        left: 1rem;
+        background-color: #ffffff;
+        border: none;
+        cursor: pointer;
+        width: clamp(1.5rem, 2.17vw, 2.25rem);
+        height: clamp(1.5rem, 2.17vw, 2.25rem);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 2;
+        box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    #new-finds-for-you .play-pause-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    @media (max-width: 767px) {
+        .svg-new-finds-for-you {
+            width: clamp(220px, 67.2vw, 550px);
+        }
+
+        #new-finds-for-you {
+            --text-card-title: clamp(10px, 4.26vw, 28px);
+            --text-card-kicker: clamp(6px, 3.2vw, 22px);
+        }
+
+        #new-finds-for-you .text-card-title {
+            font-size: var(--text-card-title, clamp(10px, 4.26vw, 28px));
+        }
+
+        #new-finds-for-you .text-card-kicker {
+            font-size: var(--text-card-kicker, clamp(6px, 3.2vw, 22px));
+        }
+
+        #new-finds-for-you .scrollable-card-count-based-width {
+            width: 185px !important;
+            min-width: 185px;
+        }
+    }
+</style>
+
+<div id="new-finds-for-you">
+
+    <section data-cname="cs_6c_wtitle_scroll" data-pz-seg-name="cs_default" data-pz-seg-id="cs_default">
+        <!-- 4 Scrollable Cards -->
+        <div class="scrollable-card-wrapper cont-1656 hp-margin bleed-scroll-right position-relative mb-3">
+            <div id="scrollable-container-new-finds"
+                class="scrollable-container scrollable-container-new-finds basic-card hide-horizontal-scrollbar-flex pe-3 pe-md-0">
+
+                <button class="css-scroll-btn css-scroll-btn-prev" id="slider-prev" role="button" data-slide="prev"
+                    onclick="scrollPrev(this)" style="display: none;">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="16" fill="white" />
+                        <rect x="2.5" y="2.5" width="27" height="27" rx="13.5" fill="white" />
+                        <rect x="2.5" y="2.5" width="27" height="27" rx="13.5" stroke="#333333" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M12.5286 16.4717C12.2682 16.2114 12.2682 15.7893 12.5286 15.5289L18.5286 9.52892C18.7889 9.26857 19.211 9.26857 19.4714 9.52892C19.7317 9.78927 19.7317 10.2114 19.4714 10.4717L13.9428 16.0003L19.4714 21.5289C19.7317 21.7893 19.7317 22.2114 19.4714 22.4717C19.211 22.7321 18.7889 22.7321 18.5286 22.4717L12.5286 16.4717Z"
+                            fill="#333333" />
+                    </svg>
+                </button>
+
+                <a href="https://www.academy.com/c/shops/mktg-offers/app-offer-7"
+                    data-omni="new_app_magellancincodemayocollection" class="position-relative scrollable-card hp-hover"
+                    aria-label="Shop new Cinco de Mayo collection from Magellan Outdoors.">
+                    <div class="position-absolute top-0 start-0 text-small padding-header" style="z-index: 1;">
+                        <div class="text-card-kicker color-white">NEW + Exclusive</div>
+                        <div class="text-card-promo color-white"></div>
+                        <div class="text-card-title color-white">Cinco de Mayo <br>Collection</div>
+                    </div>
+                    <picture>
+                        <source media="(min-width: 768px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt55b6b0862d65e49b/69d91bf58486487f9dcd835f/New_Magellan.png?auto=webp&format=jpg">
+                        <source media="(max-width: 767px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt55b6b0862d65e49b/69d91bf58486487f9dcd835f/New_Magellan.png?auto=webp&format=jpg">
+                        <img loading="lazy"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt55b6b0862d65e49b/69d91bf58486487f9dcd835f/New_Magellan.png?auto=webp&format=jpg"
+                            class="scrollable-card-count-based-width position-relative corners"
+                            alt="Two short-sleeve Magellan Outdoors button-up shirts with colorful patterned panels laid flat on a surface.">
+                    </picture>
+                </a>
+
+                <a href="https://www.academy.com/c/brands/havaianas" data-omni="new_fw_havaianasflipflops"
+                    class="position-relative scrollable-card hp-hover" aria-label="Shop new Havaianas flip-flops.">
+                    <div class="position-absolute top-0 start-0 text-small padding-header" style="z-index: 1;">
+                        <div class="text-card-kicker color-white">NEW at Academy</div>
+                        <div class="text-card-promo color-white"></div>
+                        <div class="text-card-title color-white">Havaianas Flip-Flops</div>
+                    </div>
+                    <picture>
+                        <source media="(min-width: 768px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbaacf8148c46acd3/69e5b4be3e45a769fd86c4c5/new_havaianas_R2.png?auto=webp&format=jpg">
+                        <source media="(max-width: 767px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbaacf8148c46acd3/69e5b4be3e45a769fd86c4c5/new_havaianas_R2.png?auto=webp&format=jpg">
+                        <img loading="lazy"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbaacf8148c46acd3/69e5b4be3e45a769fd86c4c5/new_havaianas_R2.png?auto=webp&format=jpg"
+                            class="scrollable-card-count-based-width position-relative corners"
+                            alt="Assorted Havaianas flip-flops in multiple pastel and neutral colors arranged side by side.">
+                    </picture>
+                </a>
+
+                <a href="https://www.academy.com/c/brands/brooks/womens-shoes-by-brooks"
+                    data-omni="new_fw_brooksuntamedcollection" class="position-relative scrollable-card hp-hover"
+                    aria-label="Shop new Brooks Untamed Collection.">
+                    <div class="position-absolute top-0 start-0 text-small padding-header" style="z-index: 1;">
+                        <div class="text-card-kicker color-white">NEW for Her</div>
+                        <div class="text-card-promo color-white"></div>
+                        <div class="text-card-title color-white">Untamed <br>Collection<Bat>
+                        </div>
+                    </div>
+                    <picture>
+                        <source media="(min-width: 768px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt88acd8c91cbb6ef2/69e22c575d4c66ec2bb8343d/new_brooks_untamedcollection_R2.png?auto=webp&format=jpg">
+                        <source media="(max-width: 767px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt88acd8c91cbb6ef2/69e22c575d4c66ec2bb8343d/new_brooks_untamedcollection_R2.png?auto=webp&format=jpg">
+                        <img loading="lazy"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt88acd8c91cbb6ef2/69e22c575d4c66ec2bb8343d/new_brooks_untamedcollection_R2.png?auto=webp&format=jpg"
+                            class="scrollable-card-count-based-width position-relative corners"
+                            alt="Pair of Brooks Untamed running shoes with patterned fabric and textured soles displayed on a neutral background.">
+                    </picture>
+                </a>
+
+                <a href="https://www.academy.com/c/brands/hey-dude-shoes" data-omni="new_fw_heydudeburlebo"
+                    class="position-relative scrollable-card hp-hover"
+                    aria-label="Shop new HEYDUDE x Burlebo Collection.">
+                    <div class="position-absolute top-0 start-0 text-small padding-header" style="z-index: 1;">
+                        <div class="text-card-kicker color-white">Campfire to Kickback</div>
+                        <div class="text-card-promo color-white"></div>
+                        <div class="text-card-title color-white">NEW HEYDUDE x <br>Burlebo Collection</div>
+                    </div>
+                    <picture>
+                        <source media="(min-width: 768px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt1040c0540db20967/69e65b4721328c6e14c87d0d/new_heydudexburlebo.png?auto=webp&format=jpg">
+                        <source media="(max-width: 767px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt1040c0540db20967/69e65b4721328c6e14c87d0d/new_heydudexburlebo.png?auto=webp&format=jpg">
+                        <img loading="lazy"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt1040c0540db20967/69e65b4721328c6e14c87d0d/new_heydudexburlebo.png?auto=webp&format=jpg"
+                            class="scrollable-card-count-based-width position-relative corners"
+                            alt="HEYDUDE x Burlebo camouflage casual shoes worn outdoors on a metal fence, featuring gray and tan camo pattern and white laces.">
+                    </picture>
+                </a>
+
+                <!-- Firearms -->
+                <a href="/c/outdoors/shooting/firearms/new-firearms#filterBarStickyArea" data-omni="new_out_firearms"
+                    class="position-relative scrollable-card hp-hover" aria-label="Shop Firearms.">
+                    <div class="position-absolute top-0 left-0 text-small padding-header" style="z-index: 1;">
+                        <div class="text-card-kicker color-white"></div>
+                        <div class="text-card-promo color-white"></div>
+                        <div class="text-card-title color-white"></div>
+                    </div>
+                    <picture>
+                        <source media="(min-width: 768px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt0c7e3c17c13c1050/68fb575b70f7d33b9f63d137/new_firearms.png?auto=webp&amp;format=pjpg">
+                        <source media="(max-width: 767px)"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt0c7e3c17c13c1050/68fb575b70f7d33b9f63d137/new_firearms.png?auto=webp&amp;format=pjpg">
+                        <img loading="lazy"
+                            srcset="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt0c7e3c17c13c1050/68fb575b70f7d33b9f63d137/new_firearms.png?auto=webp&amp;format=pjpg"
+                            class="scrollable-card-count-based-width position-relative corners" alt="New Firearms.">
+                    </picture>
+                </a>
+
+                <button class="css-scroll-btn css-scroll-btn-next" id="slider-next" role="button" data-slide="next"
+                    onclick="scrollNext(this)" style="display: none;">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="32" height="32" rx="16" fill="white" />
+                        <rect x="2.5" y="2.5" width="27" height="27" rx="13.5" fill="white" />
+                        <rect x="2.5" y="2.5" width="27" height="27" rx="13.5" stroke="#333333" />
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M19.4714 15.5289C19.7318 15.7893 19.7318 16.2114 19.4714 16.4717L13.4714 22.4717C13.2111 22.7321 12.789 22.7321 12.5286 22.4717C12.2683 22.2114 12.2683 21.7893 12.5286 21.5289L18.0572 16.0003L12.5286 10.4717C12.2683 10.2114 12.2683 9.78927 12.5286 9.52892C12.789 9.26857 13.2111 9.26857 13.4714 9.52892L19.4714 15.5289Z"
+                            fill="#333333" />
+                    </svg>
+                </button>
+
+            </div>
+        </div>
+    </section>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const CAROUSEL_ID = "scrollable-container-new-finds";
+            const PREV_BTN_ID = "slider-prev";
+            const NEXT_BTN_ID = "slider-next";
+
+            function calculateScrollAmount(carouselContainer) {
+                const cardWidth = carouselContainer.querySelector(".scrollable-card").offsetWidth + 14 + 1;
+                const visibleCards = window.innerWidth > 768 ? 5 : 1;
+                return cardWidth * visibleCards;
+            }
+
+            const updateButtonVisibility = function (carouselContainer, prevButton, nextButton) {
+                const maxScrollLeft = carouselContainer.scrollWidth - carouselContainer.clientWidth;
+                if (window.innerWidth > 768) {
+                    prevButton.style.display = carouselContainer.scrollLeft > 0 ? "block" : "none";
+                    nextButton.style.display = carouselContainer.scrollLeft < (maxScrollLeft - 1) ? "block" : "none";
+                } else {
+                    prevButton.style.display = "none";
+                    nextButton.style.display = "none";
+                }
+            };
+
+            window.scrollNext = function (nextButton) {
+                const carouselContainer = nextButton.parentElement;
+                const prevButton = carouselContainer.querySelector(`#${PREV_BTN_ID}`);
+                const scrollAmount = calculateScrollAmount(carouselContainer);
+                carouselContainer.scrollBy({ left: scrollAmount, behavior: "smooth" });
+                updateButtonVisibility(carouselContainer, prevButton, nextButton);
+            };
+
+            window.scrollPrev = function (prevButton) {
+                const carouselContainer = prevButton.parentElement;
+                const nextButton = carouselContainer.querySelector(`#${NEXT_BTN_ID}`);
+                const scrollAmount = calculateScrollAmount(carouselContainer);
+                carouselContainer.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+                updateButtonVisibility(carouselContainer, prevButton, nextButton);
+            };
+
+            const carouselContainer = document.getElementById(CAROUSEL_ID);
+            const prevButton = carouselContainer.querySelector(`#${PREV_BTN_ID}`);
+            const nextButton = carouselContainer.querySelector(`#${NEXT_BTN_ID}`);
+
+            window.addEventListener("resize", () => {
+                updateButtonVisibility(carouselContainer, prevButton, nextButton);
+            });
+
+            carouselContainer.addEventListener("scroll", function () {
+                updateButtonVisibility(carouselContainer, prevButton, nextButton);
+            });
+
+            updateButtonVisibility(carouselContainer, prevButton, nextButton);
+
+            // Academy Collection video logic
+            (function initAcademyCollectionVideo() {
+                const card = document.getElementById('academycollection');
+                const video = document.getElementById('academycollectionVideo');
+                const btn = document.getElementById('academycollectionVideoBtn');
+                const icon = document.getElementById('academycollectionVideoIcon');
+
+                if (!card || !video || !btn || !icon) return;
+
+                const playIconUrl = "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltfb7f6e5f516cd86b/68dbe6f04983061fa4f367e1/button_play_default.svg";
+                const pauseIconUrl = "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg";
+
+                function setIcon(isPaused) {
+                    icon.src = isPaused ? playIconUrl : pauseIconUrl;
+                    icon.alt = isPaused ? "Play video" : "Pause video";
+                    btn.setAttribute("aria-label", isPaused ? "Play video" : "Pause video");
+                }
+
+                function pauseVideo() {
+                    if (!video.paused) video.pause();
+                    setIcon(true);
+                }
+
+                video.addEventListener("pause", () => setIcon(true));
+                video.addEventListener("play", () => setIcon(false));
+
+                btn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    if (video.paused) {
+                        video.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                    } else {
+                        pauseVideo();
+                    }
+                });
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const visible = entry.isIntersecting && entry.intersectionRatio >= 0.25;
+                        if (visible) {
+                            video.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                        } else {
+                            pauseVideo();
+                        }
+                    });
+                }, { threshold: [0, 0.25] });
+
+                setIcon(true);
+                observer.observe(card);
+            })();
+
+
+            // carhartt video logic:
+            // - Auto-plays once when >= 25% visible
+            // - Replays once when it leaves and later becomes >= 25% visible again
+            (function initcarharttVideo() {
+                const carharttCard = document.getElementById('carhartt');
+                const carharttVideo = document.getElementById('carharttVideo');
+                const carharttBtn = document.getElementById('carharttVideoBtn');
+                const carharttIcon = document.getElementById('carharttVideoIcon');
+
+                if (!carharttCard || !carharttVideo || !carharttBtn || !carharttIcon) return;
+
+                const playIconUrl =
+                    "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltfb7f6e5f516cd86b/68dbe6f04983061fa4f367e1/button_play_default.svg";
+                const pauseIconUrl =
+                    "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg";
+
+                let hasAutoPlayedOnce = false;
+                let hasExitedAfterAutoPlay = false;
+                let hasAutoReplayedOnce = false;
+
+                function setIcon(isPaused) {
+                    if (isPaused) {
+                        carharttIcon.src = playIconUrl;
+                        carharttIcon.alt = "Play video";
+                        carharttBtn.setAttribute("aria-label", "Play video");
+                    } else {
+                        carharttIcon.src = pauseIconUrl;
+                        carharttIcon.alt = "Pause video";
+                        carharttBtn.setAttribute("aria-label", "Pause video");
+                    }
+                }
+
+                function playFromStart() {
+                    try {
+                        carharttVideo.currentTime = 0;
+                    } catch (e) { }
+                    carharttVideo.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                }
+
+                function pauseVideo() {
+                    if (!carharttVideo.paused) carharttVideo.pause();
+                    setIcon(true);
+                }
+
+                // Keep icon in sync (e.g., when video ends).
+                carharttVideo.addEventListener("ended", () => setIcon(true));
+                carharttVideo.addEventListener("pause", () => setIcon(true));
+                carharttVideo.addEventListener("play", () => setIcon(false));
+
+                // Toggle play/pause without navigating the card link.
+                carharttBtn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    if (carharttVideo.paused) {
+                        const nearEnd =
+                            carharttVideo.duration &&
+                            carharttVideo.currentTime >= Math.max(0, carharttVideo.duration - 0.05);
+                        if (carharttVideo.ended || nearEnd) {
+                            playFromStart();
+                        } else {
+                            carharttVideo.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                        }
+                    } else {
+                        pauseVideo();
+                    }
+                });
+
+                // Auto-play logic based on card visibility.
+                const carharttObserver = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            const isAtLeastQuarterVisible =
+                                entry.isIntersecting && entry.intersectionRatio >= 0.25;
+
+                            if (isAtLeastQuarterVisible) {
+                                if (!hasAutoPlayedOnce) {
+                                    hasAutoPlayedOnce = true;
+                                    playFromStart();
+                                    return;
+                                }
+
+                                if (hasExitedAfterAutoPlay && !hasAutoReplayedOnce) {
+                                    hasAutoReplayedOnce = true;
+                                    playFromStart();
+                                    return;
+                                }
+                            } else {
+                                // Consider "moved out of viewport" once it drops below the 25% threshold.
+                                if (hasAutoPlayedOnce) hasExitedAfterAutoPlay = true;
+                                pauseVideo();
+                            }
+                        });
+                    },
+                    { threshold: [0, 0.25] }
+                );
+
+                // Default icon assumes autoplay will start; observer will correct it if autoplay fails.
+                setIcon(false);
+                carharttObserver.observe(carharttCard);
+            })();
+
+            // YETI Collection video logic
+            (function initYetiCollectionVideo() {
+                const card = document.getElementById('yeticollection');
+                const video = document.getElementById('yeticollectionVideo');
+                const btn = document.getElementById('yeticollectionVideoBtn');
+                const icon = document.getElementById('yeticollectionVideoIcon');
+
+                if (!card || !video || !btn || !icon) return;
+
+                const playIconUrl = "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltfb7f6e5f516cd86b/68dbe6f04983061fa4f367e1/button_play_default.svg";
+                const pauseIconUrl = "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg";
+
+                function setIcon(isPaused) {
+                    icon.src = isPaused ? playIconUrl : pauseIconUrl;
+                    icon.alt = isPaused ? "Play video" : "Pause video";
+                    btn.setAttribute("aria-label", isPaused ? "Play video" : "Pause video");
+                }
+
+                function pauseVideo() {
+                    if (!video.paused) video.pause();
+                    setIcon(true);
+                }
+
+                video.addEventListener("pause", () => setIcon(true));
+                video.addEventListener("play", () => setIcon(false));
+
+                btn.addEventListener("click", (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    if (video.paused) {
+                        video.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                    } else {
+                        pauseVideo();
+                    }
+                });
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const visible = entry.isIntersecting && entry.intersectionRatio >= 0.25;
+                        if (visible) {
+                            video.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                        } else {
+                            pauseVideo();
+                        }
+                    });
+                }, { threshold: [0, 0.25] });
+
+                setIcon(true);
+                observer.observe(card);
+            })();
+        });
+    </script>
+
+</div>
+<!-- New Finds for You -->

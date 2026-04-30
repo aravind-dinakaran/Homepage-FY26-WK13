@@ -1,0 +1,28 @@
+Filename	Full Contentstack Link
+new_havaianas_rev1.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt8fe358c1b373a061/69e8f75842e95e5fe09fa762/new_havaianas_rev1.png
+banner_pitboss.mp4	https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt749e3f4ce20ce924/69e68bd508120b56c414df8b/banner_pitboss.mp4
+banner_pitboss-m.mp4	https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt401357a110f8ae9b/69e68bd5fe17be4768f7f0af/banner_pitboss-m.mp4
+new_mo.mp4	https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt1f1772ed16d563d3/69e6869349f5400199954580/new_mo.mp4
+headline_newfindsforyou-m.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltee79e8bd30dbaaf5/69e67c12a388f3e2a2bc1473/headline_newfindsforyou-m.svg
+headline_newfindsforyou.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt38c1c8497a88cc66/69e67c1208120b2f9b14dec9/headline_newfindsforyou.svg
+trendforfans_NFL_drafthats.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltcaebaf343d5088d5/69e67be8fe17be77b4f7f02a/trendforfans_NFL_drafthats.png
+new_centr-hyrox.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt76a924e0200b5d4a/69e67be549f540337d954527/new_centr-hyrox.png
+new_mothers-day-stanley.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt6f7beb761dd835a9/69e67be4f8cb5ca08ec0d340/new_mothers-day-stanley.png
+new_ghost-18-brooks.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt70c6468536206017/69e67be4735697dd1cb91d67/new_ghost-18-brooks.png
+new_mothers-day-stanley-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt8be5afb0b5956443/69e67be4094343de6c5d7f03/new_mothers-day-stanley-m.png
+new_havaianas.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt8b27241ab1eaf715/69e67be4606ae2a121eaa8ec/new_havaianas.png
+trendforfans_NFL_drafthats-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt95922823f76b9697/69e67be4fe17be5bfcf7f026/trendforfans_NFL_drafthats-m.png
+headline_cant-miss-savings.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltef345d60c1365422/69e67be40943430c945d7eff/headline_cant-miss-savings.svg
+headline_cant-miss-savings-m.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt5b239de296f5f433/69e67be408120b2b6a14dec5/headline_cant-miss-savings-m.svg
+headline_Trending for Fans-m.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt799e0af6c68eeb6b/69e67be413ea4b48501ae46e/headline_Trending_for_Fans-m.svg
+headline_Trending for Fans.svg	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt7885ba180993b71b/69e67be413ea4b69d11ae46a/headline_Trending_for_Fans.svg
+cant-miss-savings_2_5p-10poff-ammo.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt64d81ad1ca86b8ca/69e67bda5752b7407b6ada4d/cant-miss-savings_2_5p-10poff-ammo.png
+**cant-miss-savings_1_$50off-holosun.png**	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt1695beeebe05bd8d/69e67bda7e3d03c79c16543d/cant-miss-savings_1_$50off-holosun.png
+2card_stationary_ACC-5p-off.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blte76c5293fcc65dfc/69e67bda5c67c75e5604d405/2card_stationary_ACC-5p-off.png
+2card_carousel_1_on-the-water.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt75e693ac9ff855b9/69e67bd93886001c3cf6c939/2card_carousel_1_on-the-water.png
+2card_carousel_2_fresh-fits.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt1e45a4070df1631c/69e67bd96a672653856dcfdf/2card_carousel_2_fresh-fits.png
+2card_carousel_3_reset-day.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blt4f78b21571559a0a/69e67bd9735697c30ab91d5f/2card_carousel_3_reset-day.png
+2card_carousel_2_fresh-fits-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbf508d48a8dc6445/69e67bd91f7e6a0228b7645c/2card_carousel_2_fresh-fits-m.png
+2card_carousel_3_reset-day-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blta0b8ae244601b4f6/69e67bd942cbdc4916f26a7c/2card_carousel_3_reset-day-m.png
+2card_carousel_1_on-the-water-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blta12ed1fc7aa285a4/69e67bd921328c400fc87dae/2card_carousel_1_on-the-water-m.png
+2card_stationary_ACC-5p-off-m.png	https://images.contentstack.io/v3/assets/blt964243cdd7810dea/blta33bd3b65d318e58/69e67bd9f8cb5cdc79c0d33c/2card_stationary_ACC-5p-off-m.png

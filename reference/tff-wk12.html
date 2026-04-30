@@ -1,0 +1,385 @@
+<style>
+    /* Container Layout */
+    .category-grid {
+        display: grid;
+        gap: 16px;
+    }
+
+    /* Individual Item Styling */
+    .category-item {
+        text-align: center;
+    }
+
+    .category-item img {
+        width: 100%;
+        height: auto;
+        border-radius: 5px;
+    }
+
+    .category-item video {
+        width: 100%;
+        border-radius: 5px;
+        object-fit: fill;
+    }
+
+    .category-item h3 {
+        margin-top: 12px;
+        font-family: sans-serif;
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+    .text-card-kicker {
+        text-align: left;
+    }
+
+    .text-card-title {
+        text-align: left;
+    }
+
+    /* Desktop Version: 3 Columns */
+    @media (min-width: 768px) {
+        .category-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    /* Mobile Version: 2 Columns + Full Width Item */
+    @media (max-width: 767px) {
+        .category-grid {
+            grid-template-columns: repeat(1fr, 2);
+        }
+
+        .full-width-mobile {
+            grid-column: span 2;
+        }
+
+        .full-width-mobile img,
+        .full-width-mobile video {
+            aspect-ratio: 1.8 / 1;
+            object-fit: cover;
+        }
+
+        .vertical-mobile img,
+        .vertical-mobile video {
+            aspect-ratio: 1 / 1.3;
+            object-fit: cover;
+        }
+    }
+</style>
+
+<style>
+    #trending-fans {
+        --text-card-title: clamp(16px, 1.69vw, 28px);
+        --text-card-kicker: clamp(12px, 1.33vw, 22px);
+    }
+
+    #trending-fans .text-card-title {
+        font-size: var(--text-card-title, clamp(16px, 1.69vw, 28px));
+    }
+
+    #trending-fans .text-card-kicker {
+        font-size: var(--text-card-kicker, clamp(12px, 1.33vw, 22px));
+    }
+
+    .svg-trending-fans {
+        width: clamp(250px, 40.95vw, 600px);
+    }
+
+    .fish-card-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+    }
+
+    @media (max-width: 767px) {
+        .fish-card-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+    }
+
+    /* Play/Pause Button */
+    #trending-fans .video-control-button {
+        position: absolute;
+        bottom: 1rem;
+        right: 1rem;
+        background-color: #ffffff;
+        border: none;
+        cursor: pointer;
+        width: clamp(1.5rem, 2.17vw, 2.25rem);
+        height: clamp(1.5rem, 2.17vw, 2.25rem);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 2;
+        box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    #trending-fans .play-pause-icon {
+        width: 24px;
+        height: 24px;
+    }
+</style>
+
+<section id="trending-fans" data-cname="cs_3c_wtitle_stack" data-pz-seg-name="cs_default" data-pz-seg-id="cs_default">
+    <div class="text-center my-3">
+        <svg class="svg-trending-fans" viewBox="0 0 609 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img"
+            aria-label="Trending for Fans">
+            <!-- SVG paths unchanged -->
+            <path
+                d="M1.81594 23.22H35.8959V35.22H25.4159V76.5H12.3759V35.22H1.81594V23.22ZM53.5578 57.94V76.5H40.5178V23.22H60.0378C69.1578 23.22 74.7578 28.66 74.7578 37.46V43.7C74.7578 49.3 72.4378 53.54 68.4378 55.86L75.8778 76.5H62.5178L55.9578 57.94H53.5578ZM53.5578 33.62V47.78H56.7578C60.2778 47.78 61.7178 46.1 61.7178 42.74V38.74C61.7178 35.3 60.2778 33.62 56.7578 33.62H53.5578ZM80.1866 23.22H109.947V34.98H92.9066V43.7H105.947V55.06H92.9066V64.74H109.947V76.5H80.1866V23.22ZM115.637 23.22H128.517L140.277 52.58H140.437L140.197 23.22H151.477V76.5H138.837L126.837 46.66H126.677L126.917 76.5H115.637V23.22ZM158.196 23.22H176.276C187.716 23.22 194.036 29.46 194.036 40.66V59.14C194.036 70.34 187.716 76.5 176.276 76.5H158.196V23.22ZM171.236 33.86V65.86H175.316C179.156 65.86 180.836 63.54 180.836 59.78V39.94C180.836 36.18 179.156 33.86 175.316 33.86H171.236ZM200.214 23.22H213.254V76.5H200.214V23.22ZM220.19 23.22H233.07L244.83 52.58H244.99L244.75 23.22H256.03V76.5H243.39L231.39 46.66H231.23L231.47 76.5H220.19V23.22ZM280.029 22.1C291.149 22.1 297.309 27.7 297.309 39.3V42.66H285.469V39.62C285.469 35.54 283.629 33.54 280.429 33.54C277.069 33.54 275.149 35.78 275.149 39.78V60.26C275.149 64.34 277.149 66.5 280.349 66.5C283.469 66.5 285.549 64.42 285.549 60.42V56.74H280.429V48.18H297.709V76.5H291.709L289.869 69.38C287.869 73.46 284.269 77.54 277.069 77.54C268.029 77.54 261.949 71.14 261.949 59.86V40.18C261.949 28.82 269.549 22.1 280.029 22.1Z"
+                fill="#1946C8" />
+            <path
+                d="M317.819 94.6782C315.265 94.8568 313.847 94.0738 313.125 92.9213C312.767 92.385 312.973 91.8894 313.418 91.3771C316.786 87.9338 318.055 85.4392 320.436 79.3383L330.283 53.8693L335.375 40.682C340.193 28.1554 348.151 12.3618 358.047 11.6698C361.957 11.3964 363.903 13.987 364.199 18.2167C364.913 28.4317 355.872 48.2306 340.905 58.9808C341.556 62.5441 343.21 65.5561 347.2 65.2771C354.063 64.7971 358.768 55.2457 360.21 51.7766C360.885 49.9651 364.417 51.1617 363.673 53.1384C361.03 60.0596 354.951 69.4666 346.811 70.0358C342.342 70.3483 339.364 67.91 337.773 64.6531L331.868 79.9824C329.019 87.3992 324.523 94.2094 317.819 94.6782ZM342.792 51.5511C354.128 40.4934 360.293 23.1411 359.924 17.874C359.852 16.8365 359.488 16.2204 358.929 16.2595C355.817 16.4771 351.329 29.141 347.472 39.3549L342.792 51.5511ZM369.294 71.5912C361.553 72.1325 357.866 67.5786 357.442 61.5134C356.7 50.8993 365.591 35.8424 378.839 34.9161C386.58 34.3748 390.187 38.9343 390.617 45.0793C390.84 48.2715 390.208 51.8443 388.846 55.3077L389.085 55.291C392.357 55.0622 395.204 53.3394 396.84 49.2152C397.516 47.4037 400.968 48.6058 400.304 50.5769C397.872 57.0824 393.006 59.7483 388.696 60.0497C387.898 60.1055 387.174 60.0759 386.53 60.0407C382.788 66.1567 376.796 71.0667 369.294 71.5912ZM373.449 64.4841C376.88 64.2442 379.803 61.3131 381.946 57.5545C381.24 56.6415 380.917 55.4611 380.834 54.2641C380.61 51.0719 382.366 47.5007 385.314 46.0916C385.361 45.6072 385.333 45.2082 385.305 44.8091C385.098 41.8563 383.831 39.7797 381.197 39.9639C374.892 40.4047 368.558 53.0374 369.049 60.0602C369.239 62.7736 370.576 64.685 373.449 64.4841ZM413.345 68.5109C408.397 68.8569 405.027 66.5263 404.703 61.8976C404.563 59.9025 404.949 57.3895 406.11 54.5014L411.964 39.5768C408.953 40.108 406.628 40.1103 404.519 39.7765L400.303 50.577C399.833 51.8929 396.084 51.0324 396.839 49.2153C399.717 42.1975 400.785 36.8299 400.53 32.036C400.485 31.3975 400.691 30.902 401.318 30.6977C404.831 29.3293 407.439 31.0716 406.596 35.0602C411.126 35.6256 416.816 34.4257 422.165 32.929C422.792 32.7247 423.282 32.8508 423.64 33.3872L424.71 34.9163C425.068 35.4526 425.096 35.8516 424.895 36.427L418.996 51.8361C417.977 54.4736 417.558 56.5077 417.659 57.9442C417.776 59.6201 418.635 60.4422 419.912 60.3529C422.626 60.1632 426.007 55.7566 429.559 46.9273C430.235 45.1157 433.767 46.3123 433.023 48.289C428.325 60.2458 421.406 67.9472 413.345 68.5109Z"
+                fill="#1946C8" />
+            <path
+                d="M341.679 89.503L334.13 82.2931C333.66 81.7851 333.787 81.2628 334.375 81.1652C374.364 70.3009 403.324 71.7078 427.271 73.456C427.734 73.5324 427.937 73.9655 427.748 74.4877L427.243 76.0543C427.117 76.4845 426.92 76.7492 426.724 76.7578C406.995 75.2754 379.537 77.211 342.532 89.7566C342.203 89.8457 341.936 89.7709 341.67 89.5118L341.679 89.503Z"
+                fill="#1946C8" />
+            <path
+                d="M460.479 23.22H489.839V35.06H473.359V45.14H485.679V56.66H473.359V76.5H460.479V23.22ZM514.929 76.5L513.169 67.62H501.089L499.329 76.5H487.489L499.729 22.98H515.409L527.569 76.5H514.929ZM507.169 37.62L503.089 57.94H511.329L507.329 37.62H507.169ZM530.832 23.22H543.712L555.472 52.58H555.632L555.392 23.22H566.672V76.5H554.032L542.032 46.66H541.872L542.112 76.5H530.832V23.22ZM589.231 22.1C600.991 22.1 605.951 28.5 605.951 37.3V40.34H593.871V37.54C593.871 34.58 592.511 32.58 589.311 32.58C586.191 32.58 584.751 34.34 584.751 36.58C584.751 39.46 586.591 41.14 593.791 44.9C602.591 49.54 606.351 53.38 606.351 61.78C606.351 71.46 600.431 77.62 588.671 77.62C576.191 77.62 571.551 71.06 571.551 62.42V58.66H583.871V61.22C583.871 64.74 585.151 67.14 588.751 67.14C592.111 67.14 593.631 65.3 593.631 62.74C593.631 59.62 591.871 58.18 584.511 54.26C575.791 49.62 572.031 45.3 572.031 37.46C572.031 28.9 577.871 22.1 589.231 22.1Z"
+                fill="#1946C8" />
+        </svg>
+    </div>
+
+    <div class="category-grid cont-1656 hp-margin mt-3 mb-3">
+        <!-- NBA VIDEO CARD (with play/pause button) -->
+        <div class="category-item full-width-mobile">
+            <a href="https://www.academy.com/c/fan-shop/nba" data-omni="trendforfans_app_NBA"
+                aria-label="Shop NBA apparel and gear for your team." id="nbaCard" class="position-relative d-block">
+                <div class="position-absolute left-0 text-small padding-header" style="z-index: 1">
+                    <div class="text-card-kicker color-white">Rep Your Team</div>
+                    <div class="text-card-promo color-white"></div>
+                    <div class="text-card-title color-white">NBA Playoffs Are Here</div>
+                    <div class="text-card-kicker color-white"></div>
+                </div>
+                <video id="nbaVideo" class="slider-img br-right" aria-label="Shop NBA apparel and gear for your team."
+                    muted loop playsinline preload="metadata">
+                    <source media="(min-width: 768px)"
+                        src="https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt5443f0389fa1af9f/69e2636e95cc741c2a16e0cc/trendforfans_NBA.mp4"
+                        type="video/mp4" />
+                    <source media="(max-width: 767px)"
+                        src="https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt823afeba05dffe74/69e26368fc22ead79cd1182b/trendforfans_NBA-m.mp4"
+                        type="video/mp4" />
+                </video>
+                <button id="nbaVideoBtn" class="video-control-button" type="button" aria-label="Pause video">
+                    <img id="nbaVideoIcon"
+                        src="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg"
+                        alt="Pause video" class="play-pause-icon" />
+                </button>
+            </a>
+        </div>
+
+        <!-- NFL CARD (unchanged) -->
+        <div class="category-item vertical-mobile">
+            <a href="https://www.academy.com/c/shops/fan-shop-hats/nfl-hats-beanies" data-omni="trendforfans_app_NFL"
+                aria-label="Shop NFL Draft Hats.">
+                <div class="position-absolute left-0 text-small padding-header" style="z-index: 1">
+                    <div class="text-card-kicker color-white">Just Dropped</div>
+                    <div class="text-card-promo color-white"></div>
+                    <div class="text-card-title color-white">NFL Draft Hats</div>
+                    <div class="text-card-kicker color-white"></div>
+                </div>
+                <picture>
+                    <source media="(min-width: 768px)" srcset="
+              https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltc739c158a1d9e551/69e17b1a2c7f18c2648f4e46/trendforfans_NFL_drafthats.png?auto=webp
+            " />
+                    <source media="(max-width: 767px)" srcset="
+              https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltd5a9bee64b971b83/69e17b19b1423d949cc58e8c/trendforfans_NFL_drafthats-m.png?auto=webp
+            " />
+                    <img loading="lazy" class="slider-img br-right"
+                        src="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltd5a9bee64b971b83/69e17b19b1423d949cc58e8c/trendforfans_NFL_drafthats-m.png?auto=webp"
+                        alt="NFL Draft Hats" />
+                </picture>
+            </a>
+        </div>
+
+        <!-- NHL VIDEO CARD (unchanged, keeps autoplay/loop) -->
+        <div class="category-item vertical-mobile">
+            <a id="nhlCard" href="https://www.academy.com/c/fan-shop/fan-shop-jerseys/nhl-jerseys"
+                data-omni="trendforfans_app_NHL" aria-label="Shop NHL Jerseys." class="position-relative d-block">
+                <div class="position-absolute left-0 text-small padding-header" style="z-index: 1">
+                    <div class="text-card-kicker color-white">Face Off on Ice</div>
+                    <div class="text-card-promo color-white"></div>
+                    <div class="text-card-title color-white">NHL Jerseys</div>
+                    <div class="text-card-kicker color-white"></div>
+                </div>
+                <video id="nhlVideo" class="slider-img br-right" aria-label="NHL Jerseys" muted loop playsinline
+                    preload="metadata">
+                    <source media="(min-width: 768px)"
+                        src="https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt533f1397a7b09174/69e5bc8afc22ea48c5d11c39/FanShop-Card_Desktop.mp4"
+                        type="video/mp4" />
+                    <source media="(max-width: 767px)"
+                        src="https://assets.contentstack.io/v3/assets/blt964243cdd7810dea/blt09b94fefb4d6a2a3/69e14d46fe17be6f98f7e24b/NHL-Jerseys-m.mp4"
+                        type="video/mp4" />
+                </video>
+                <button id="nhlVideoBtn" class="video-control-button" type="button" aria-label="Pause video">
+                    <img id="nhlVideoIcon"
+                        src="https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg"
+                        alt="Pause video" class="play-pause-icon" />
+                </button>
+            </a>
+        </div>
+    </div>
+</section>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        (function initNbaVideo() {
+            const nbaCard = document.getElementById("nbaCard");
+            const nbaVideo = document.getElementById("nbaVideo");
+            const nbaBtn = document.getElementById("nbaVideoBtn");
+            const nbaIcon = document.getElementById("nbaVideoIcon");
+
+            if (!nbaCard || !nbaVideo || !nbaBtn || !nbaIcon) return;
+
+            const playIconUrl =
+                "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltfb7f6e5f516cd86b/68dbe6f04983061fa4f367e1/button_play_default.svg";
+            const pauseIconUrl =
+                "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg";
+
+            let hasAutoPlayedOnce = false;
+            let hasExitedAfterAutoPlay = false;
+            let hasAutoReplayedOnce = false;
+
+            function setIcon(isPaused) {
+                if (isPaused) {
+                    nbaIcon.src = playIconUrl;
+                    nbaIcon.alt = "Play video";
+                    nbaBtn.setAttribute("aria-label", "Play video");
+                } else {
+                    nbaIcon.src = pauseIconUrl;
+                    nbaIcon.alt = "Pause video";
+                    nbaBtn.setAttribute("aria-label", "Pause video");
+                }
+            }
+
+            function playFromStart() {
+                try {
+                    nbaVideo.currentTime = 0;
+                } catch (e) { }
+                nbaVideo
+                    .play()
+                    .then(() => setIcon(false))
+                    .catch(() => setIcon(true));
+            }
+
+            function pauseVideo() {
+                if (!nbaVideo.paused) nbaVideo.pause();
+                setIcon(true);
+            }
+
+            nbaVideo.addEventListener("ended", () => setIcon(true));
+            nbaVideo.addEventListener("pause", () => setIcon(true));
+            nbaVideo.addEventListener("play", () => setIcon(false));
+
+            nbaBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+
+                if (nbaVideo.paused) {
+                    const nearEnd =
+                        nbaVideo.duration &&
+                        nbaVideo.currentTime >= Math.max(0, nbaVideo.duration - 0.05);
+                    if (nbaVideo.ended || nearEnd) {
+                        playFromStart();
+                    } else {
+                        nbaVideo
+                            .play()
+                            .then(() => setIcon(false))
+                            .catch(() => setIcon(true));
+                    }
+                } else {
+                    pauseVideo();
+                }
+            });
+
+            const nbaObserver = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            if (!hasAutoPlayedOnce) {
+                                hasAutoPlayedOnce = true;
+                                playFromStart();
+                                return;
+                            }
+                            if (hasExitedAfterAutoPlay && !hasAutoReplayedOnce) {
+                                hasAutoReplayedOnce = true;
+                                playFromStart();
+                                return;
+                            }
+                        } else {
+                            // Only reaches here when card is 100% out of view
+                            if (hasAutoPlayedOnce) hasExitedAfterAutoPlay = true;
+                            pauseVideo();
+                        }
+                    });
+                },
+                { threshold: 0 }, // fire only when fully out (0%) or any part enters (>0%)
+            );
+
+            setIcon(false);
+            nbaObserver.observe(nbaCard);
+        })();
+
+        // NHL video play/pause button functionality
+        (function initNhlVideo() {
+            const nhlCard = document.getElementById("nhlCard");
+            const nhlVideo = document.getElementById("nhlVideo");
+            const nhlBtn = document.getElementById("nhlVideoBtn");
+            const nhlIcon = document.getElementById("nhlVideoIcon");
+
+            if (!nhlCard || !nhlVideo || !nhlBtn || !nhlIcon) return;
+
+            const playIconUrl =
+                "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltfb7f6e5f516cd86b/68dbe6f04983061fa4f367e1/button_play_default.svg";
+            const pauseIconUrl =
+                "https://images.contentstack.io/v3/assets/blt964243cdd7810dea/bltbb12959797e4cc5a/68dbe6f05b98db396064ec16/button_pause_default.svg";
+
+            function setIcon(isPaused) {
+                if (isPaused) {
+                    nhlIcon.src = playIconUrl;
+                    nhlIcon.alt = "Play video";
+                    nhlBtn.setAttribute("aria-label", "Play video");
+                } else {
+                    nhlIcon.src = pauseIconUrl;
+                    nhlIcon.alt = "Pause video";
+                    nhlBtn.setAttribute("aria-label", "Pause video");
+                }
+            }
+
+            function playFromStart() {
+                try { nhlVideo.currentTime = 0; } catch (e) { }
+                nhlVideo.play().then(() => setIcon(false)).catch(() => setIcon(true));
+            }
+
+            nhlVideo.addEventListener("ended", () => setIcon(true));
+            nhlVideo.addEventListener("pause", () => setIcon(true));
+            nhlVideo.addEventListener("play", () => setIcon(false));
+
+            // Autoplay on load
+            nhlVideo.play().then(() => setIcon(false)).catch(() => setIcon(true));
+
+            nhlBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+
+                if (nhlVideo.paused) {
+                    const nearEnd =
+                        nhlVideo.duration &&
+                        nhlVideo.currentTime >= Math.max(0, nhlVideo.duration - 0.05);
+                    if (nhlVideo.ended || nearEnd) {
+                        playFromStart();
+                    } else {
+                        nhlVideo.play().then(() => setIcon(false)).catch(() => setIcon(true));
+                    }
+                } else {
+                    if (!nhlVideo.paused) nhlVideo.pause();
+                    setIcon(true);
+                }
+            });
+        })();
+
+    });
+</script>
